@@ -17,8 +17,8 @@
 
 I'm a Data Centre Engineer in London, working hands-on with the servers, storage and networks that cloud platforms depend on. Now I'm working my way up the stack into DevOps, building on AWS and packaging apps in containers.
 
-☁️ AWS: building networks with VPCs, subnets, NAT Gateways and security groups, and running servers on EC2
-🐳 Containerisation: writing Dockerfiles, storing images in Amazon ECR and running them with Docker Compose
+-☁️ AWS: building networks with VPCs, subnets, NAT Gateways and security groups, and running servers on EC2
+-🐳 Containerisation: writing Dockerfiles, storing images in Amazon ECR and running them with Docker Compose
 
 ---
 
